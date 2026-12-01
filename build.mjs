@@ -1024,7 +1024,7 @@ function paginaInicio() {
   </video>
   <div class="cont">
     <span class="kicker">Casas amuebladas · ${esc(marca.ciudad)}, ${esc(marca.estado)}</span>
-    <h1>${cap(enLetra(casas.length))} casas. ${cap(enLetra(ZONAS_CON_CASAS.length))} zonas. <em>Un Torreón para quedarse.</em></h1>
+    <h1>Casas amuebladas en renta en ${esc(marca.ciudad)}. <em>${cap(enLetra(casas.length))} casas, ${enLetra(ZONAS_CON_CASAS.length)} zonas.</em></h1>
     <p class="lead">Casas completas y listas para entrar, de ${PERSONAS} personas, con clima, cocina y factura. Por noche, por semana o por mes: tú eliges la zona, nosotros la casa.</p>
     <div class="hero-cta">
       <a href="#casas" class="btn btn-claro">Ver las ${casas.length} casas</a>
