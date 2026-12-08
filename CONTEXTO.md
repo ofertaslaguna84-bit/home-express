@@ -29,7 +29,7 @@ Reservando directo sale más barato porque no se paga la comisión de plataforma
 | **Viñedos** | 10 | 3 | 5 | 2.5 | $1,560 | $45,000 | $48,000 |
 | **Los Viñedos** | 10 | 3 | 5 | 2.5 | $1,560 | $45,000 | $48,000 |
 | **Alebrijes Residencial** | 8 | 3 | 3 | 2.5 | $1,560 | se cotiza | se cotiza |
-| **Villas Santorini** | 16 | 3 | 3 | 2.5 | $1,560 | se cotiza | se cotiza |
+| **Villas Santorini** | 16 | 4 | 9 | 2.5 | $1,560 | se cotiza | se cotiza |
 | **Provitec** | 12 | 4 | 7 | — | $1,560 | $40,000 | $43,000 |
 | **Los Viñedos** | 8 | 3 | 7 | 2.5 | $1,550 | se cotiza | se cotiza |
 | **Límite Torreón-Gómez Palacio** | 11 | 2 | 6 | 2 | $1,450 | se cotiza | se cotiza |
@@ -88,14 +88,14 @@ Casa nueva de dos pisos en fraccionamiento cerrado, rumbo a la antigua carretera
 
 ### Villas Santorini — Casa Santorini
 
-- **Capacidad:** 16 personas · 3 recámaras · 3 camas · 2.5 baños
+- **Capacidad:** 16 personas · 4 recámaras · 9 camas · 2.5 baños
 - **Precio por noche:** $1,560 entre semana · $2,740 fin de semana
 - **En Airbnb:** no está publicada; solo se renta directo
 - **Por mes:** se cotiza por WhatsApp
-- **Destaca por:** Totalmente amueblada, Cocina con barra, Lavadora y secadora, A 5 minutos de Galerías Laguna
+- **Destaca por:** Recámara en planta baja, Totalmente amueblada, Cocina con barra, Lavadora y secadora, A 5 minutos de Galerías Laguna
 - **Ficha:** https://hostalia.com.mx/casas/santorini/
 
-En Villas Santorini, a cinco minutos de Galerías Laguna. Sala amplia, cocina equipada con barra, comedor, 3 recámaras con clóset y lavadora y secadora.
+En Villas Santorini, a cinco minutos de Galerías Laguna. 4 recámaras y 9 camas para hasta 16 personas: una recámara en planta baja con 2 matrimoniales (sin escaleras) y arriba tres recámaras, una con 2 individuales y king, y dos con matrimonial y queen. Sala amplia, cocina equipada con barra, comedor y lavadora y secadora.
 
 ### Provitec — Casa Provitec
 
