@@ -1200,7 +1200,7 @@ function paginaCasa(c) {
     },
     {
       q: `¿Cuántas personas caben en ${c.nombre}?`,
-      a: `Hasta ${c.huespedes} personas, en ${c.recamaras} recámaras con ${c.camas} camas${c.banos ? ` y ${c.banos} baños` : ''}. Si son más, tenemos otras casas — la más grande recibe 12.`,
+      a: `Hasta ${c.huespedes} personas, en ${c.recamaras} recámaras con ${c.camas} camas${c.banos ? ` y ${c.banos} baños` : ''}. Si son más, tenemos otras casas — la más grande recibe ${Math.max(...casas.map((x) => x.huespedes))}.`,
     },
     ...(() => {
       const cz = cercaDe(c);
