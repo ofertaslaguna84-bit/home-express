@@ -1,6 +1,6 @@
 # Hostalia — contexto para responder clientes
 
-> Documento generado desde los datos reales del negocio. Última actualización: 12 de noviembre de 2026.
+> Documento generado desde los datos reales del negocio. Última actualización: 7 de diciembre de 2026.
 > Si cambian precios o casas: `node scripts/generar-contexto.mjs`
 
 ## Qué es el negocio
@@ -24,13 +24,13 @@ Reservando directo sale más barato porque no se paga la comisión de plataforma
 | **Torreón** | 14 | 6 | 7 | 4 | $2,000 | se cotiza | se cotiza |
 | **Senderos** | 8 | 3 | 5 | 2.5 | $1,900 | se cotiza | se cotiza |
 | **Los Viñedos** | 10 | 3 | 5 | 3.5 | $1,800 | se cotiza | se cotiza |
-| **Viñedos** | 10 | 3 | 5 | 2.5 | $1,750 | $45,000 | $48,000 |
-| **Los Viñedos** | 10 | 3 | 5 | 2.5 | $1,750 | $45,000 | $48,000 |
-| **Provitec** | 12 | 4 | 7 | — | $1,750 | $40,000 | $43,000 |
 | **Almendros** | 12 | 3 | 8 | 2.5 | $1,710 | $45,000 | $48,000 |
 | **Los Viñedos** | 11 | 3 | 6 | 2.5 | $1,670 | $45,000 | $48,000 |
-| **Alebrijes Residencial** | 8 | 3 | 3 | 2.5 | $1,650 | se cotiza | se cotiza |
-| **Villas Santorini** | 8 | 3 | 3 | 2.5 | $1,650 | se cotiza | se cotiza |
+| **Viñedos** | 10 | 3 | 5 | 2.5 | $1,560 | $45,000 | $48,000 |
+| **Los Viñedos** | 10 | 3 | 5 | 2.5 | $1,560 | $45,000 | $48,000 |
+| **Alebrijes Residencial** | 8 | 3 | 3 | 2.5 | $1,560 | se cotiza | se cotiza |
+| **Villas Santorini** | 16 | 3 | 3 | 2.5 | $1,560 | se cotiza | se cotiza |
+| **Provitec** | 12 | 4 | 7 | — | $1,560 | $40,000 | $43,000 |
 | **Los Viñedos** | 8 | 3 | 7 | 2.5 | $1,550 | se cotiza | se cotiza |
 | **Límite Torreón-Gómez Palacio** | 11 | 2 | 6 | 2 | $1,450 | se cotiza | se cotiza |
 | **Cerca de Gómez Palacio** | 10 | 3 | 7 | 3.5 | $1,450 | se cotiza | se cotiza |
@@ -56,7 +56,7 @@ Reservando directo sale más barato porque no se paga la comisión de plataforma
 ### Viñedos — Casa Leones
 
 - **Capacidad:** 10 personas · 3 recámaras · 5 camas · 2.5 baños
-- **Precio por noche:** $1,750 entre semana · $1,750 fin de semana
+- **Precio por noche:** $1,560 entre semana · $2,740 fin de semana
 - **En Airbnb:** no está publicada; solo se renta directo
 - **Por mes:** $45,000 sin servicios · $48,000 con servicios (agua, luz, gas, internet)
 - **Destaca por:** Alberca y asador, Lavadora y secadora, Clima en toda la casa, Patio con pasto
@@ -67,7 +67,7 @@ En Viñedos, con alberca y asador en el fraccionamiento, patio con pasto, lavado
 ### Los Viñedos — Casa Linces
 
 - **Capacidad:** 10 personas · 3 recámaras · 5 camas · 2.5 baños
-- **Precio por noche:** $1,750 entre semana · $1,750 fin de semana
+- **Precio por noche:** $1,560 entre semana · $2,740 fin de semana
 - **En Airbnb:** no está publicada; solo se renta directo
 - **Por mes:** $45,000 sin servicios · $48,000 con servicios (agua, luz, gas, internet)
 - **Destaca por:** Alberca del fraccionamiento, Privada con seguridad, Clima, lavadora y secadora, Cochera para 2 autos
@@ -78,7 +78,7 @@ En privada con seguridad, a 6 minutos de Galerías Laguna, 5 de la zona industri
 ### Alebrijes Residencial — Casa Alebrijes
 
 - **Capacidad:** 8 personas · 3 recámaras · 3 camas · 2.5 baños
-- **Precio por noche:** $1,650 entre semana · $1,650 fin de semana
+- **Precio por noche:** $1,560 entre semana · $2,740 fin de semana
 - **En Airbnb:** no está publicada; solo se renta directo
 - **Por mes:** se cotiza por WhatsApp
 - **Destaca por:** Totalmente amueblada, Clima en toda la casa, Cochera techada para 2 autos, Sala de TV
@@ -88,8 +88,8 @@ Casa nueva de dos pisos en fraccionamiento cerrado, rumbo a la antigua carretera
 
 ### Villas Santorini — Casa Santorini
 
-- **Capacidad:** 8 personas · 3 recámaras · 3 camas · 2.5 baños
-- **Precio por noche:** $1,650 entre semana · $1,650 fin de semana
+- **Capacidad:** 16 personas · 3 recámaras · 3 camas · 2.5 baños
+- **Precio por noche:** $1,560 entre semana · $2,740 fin de semana
 - **En Airbnb:** no está publicada; solo se renta directo
 - **Por mes:** se cotiza por WhatsApp
 - **Destaca por:** Totalmente amueblada, Cocina con barra, Lavadora y secadora, A 5 minutos de Galerías Laguna
@@ -100,7 +100,7 @@ En Villas Santorini, a cinco minutos de Galerías Laguna. Sala amplia, cocina eq
 ### Provitec — Casa Provitec
 
 - **Capacidad:** 12 personas · 4 recámaras · 7 camas
-- **Precio por noche:** $1,750 entre semana · $1,750 fin de semana
+- **Precio por noche:** $1,560 entre semana · $2,740 fin de semana
 - **En Airbnb:** no está publicada; solo se renta directo
 - **Por mes:** $40,000 sin servicios · $43,000 con servicios (agua, luz, gas, internet)
 - **Destaca por:** 12 personas, 7 camas, Recámara en planta baja, Cerca de Mieleras y Ferropuerto, Junto a Blvd. Revolución
@@ -336,7 +336,7 @@ Es un sitio estático generado por `build.mjs` desde `casas.json`. Todo sale de 
 node build.mjs      genera docs/ (lo que publica GitHub Pages)
 ```
 
-**Páginas:** portada, una ficha por casa, blog y 18 artículos.
+**Páginas:** portada, una ficha por casa, blog y 42 artículos.
 
 **Cómo se calculan los precios:** en `casas.json` se guarda la tarifa base (la del
 calendario de Airbnb). El sitio calcula solo:
