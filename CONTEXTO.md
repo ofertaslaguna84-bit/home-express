@@ -95,7 +95,7 @@ Casa nueva de dos pisos en fraccionamiento cerrado, rumbo a la antigua carretera
 - **Destaca por:** Recámara en planta baja, Totalmente amueblada, Cocina con barra, Lavadora y secadora, A 5 minutos de Galerías Laguna
 - **Ficha:** https://hostalia.com.mx/casas/santorini/
 
-En Villas Santorini, a cinco minutos de Galerías Laguna. 4 recámaras y 9 camas para hasta 16 personas: una recámara en planta baja con 2 matrimoniales (sin escaleras) y arriba tres recámaras, una con 2 individuales y king, y dos con matrimonial y queen. Sala amplia, cocina equipada con barra, comedor y lavadora y secadora.
+En Villas Santorini, a cinco minutos de Galerías Laguna. 4 recámaras y 9 camas para hasta 16 personas: una recámara en planta baja con 2 matrimoniales (sin escaleras) y arriba la principal con king y matrimonial, otra con matrimonial y queen, y otra con queen y 2 individuales. Sala amplia, cocina equipada con barra, comedor y lavadora y secadora.
 
 ### Provitec — Casa Provitec
 
