@@ -3549,7 +3549,18 @@ Hostalia (antes Home Express) renta 20 casas y departamentos propios en Torreón
 - P: ¿Facturan a una firma de fuera de Coahuila?
   R: Sí, CFDI a cualquier razón social de México.
 
-## Artículos del blog (43)
+## Artículos del blog (44)
+
+### Casa para posada en Torreón: capacidad, reglas y precios
+- URL: https://hostalia.com.mx/blog/posada-de-empresa-casa-con-alberca-torreon/
+- Publicado: 2026-12-08
+- Resumen: En Torreón puedes rentar una casa amueblada para la posada de tu equipo desde $1,340 + IVA por noche, con capacidad de 8 a 16 personas según la casa. No es un salón de eventos: es una casa habitada con reglas de horario, ruido y número máximo de personas.
+- P: ¿Puedo hacer la posada con música y DJ en la casa?
+  R: No. Las casas no son salón de eventos: no se permite música en vivo, DJ ni fiestas con venta de alcohol. Son casas con vecinos y el ruido tiene horario. Si tu plan incluye eso, necesitas un salón.
+- P: ¿Cuántas personas pueden llegar a la posada?
+  R: Exactamente las de la reserva. La capacidad va de 8 a 16 personas según la casa y es el máximo, no una sugerencia. Si llega más gente, se cobra extra o se cancela la estancia.
+- P: ¿La limpieza y el IVA están incluidos en el precio por noche?
+  R: No. Los precios publicados son + IVA (16%) y la limpieza se cobra aparte: $550 + IVA por servicio, una vez por semana. Todo se desglosa en la cotización y facturamos CFDI.
 
 ### Hospedaje Semana Santa Torreón: casas cerca del Cristo de las Noas
 - URL: https://hostalia.com.mx/blog/semana-santa-cristo-de-las-noas-hospedaje/
