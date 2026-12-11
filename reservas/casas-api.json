@@ -64,7 +64,7 @@
       "precioNoche": 1390,
       "precioFinde": 1890,
       "minNoches": 2,
-      "reservaEnLinea": true,
+      "reservaEnLinea": false,
       "airbnbIds": [
         "1838560479085733790"
       ]
