@@ -58,6 +58,18 @@
       ]
     },
     {
+      "slug": "palmas",
+      "nombre": "Casa Palmas",
+      "huespedes": 10,
+      "precioNoche": 1390,
+      "precioFinde": 1890,
+      "minNoches": 2,
+      "reservaEnLinea": true,
+      "airbnbIds": [
+        "1838560479085733790"
+      ]
+    },
+    {
       "slug": "provitec",
       "nombre": "Casa Provitec",
       "huespedes": 12,

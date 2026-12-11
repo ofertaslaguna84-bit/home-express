@@ -175,6 +175,42 @@
       ]
     },
     {
+      "slug": "palmas",
+      "nombre": "Casa Palmas",
+      "titulo": "Casa amueblada para 10 personas en Los Viñedos, con terraza y asador",
+      "zona": "Los Viñedos",
+      "huespedes": 10,
+      "recamaras": 3,
+      "banos": 2.5,
+      "camas": 5,
+      "precioNoche": 1390,
+      "precioFinde": 1890,
+      "minNoches": 2,
+      "destacados": [
+        "Terraza en azotea con asador",
+        "Clima en las recámaras",
+        "Lavadora y secadora",
+        "Filtro de agua potable",
+        "Internet incluido"
+      ],
+      "fotos": [
+        "palmas-portada",
+        "palmas-comedor",
+        "palmas-recamara-a",
+        "palmas-recamara-b",
+        "palmas-recamara-c",
+        "palmas-recamara-d",
+        "palmas-terraza",
+        "palmas-bano",
+        "palmas-bano-2"
+      ],
+      "resumen": "Casa de dos plantas en Quintas Campestre Los Laureles, zona Los Viñedos, céntrica. 3 recámaras con clima y 5 camas (king, 2 matrimoniales y 2 individuales), más 2 sofás en la sala de abajo, para hasta 10 personas. 2.5 baños, sala, comedor, cocina equipada, lavadora y secadora, filtro de agua potable e internet. Terraza en la azotea con asador para convivir.",
+      "reservaEnLinea": true,
+      "airbnbIds": [
+        "1838560479085733790"
+      ]
+    },
+    {
       "slug": "provitec",
       "nombre": "Casa Provitec",
       "titulo": "Casa para 12 personas cerca de la zona industrial de Mieleras",
