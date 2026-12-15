@@ -73,12 +73,12 @@ La limpieza es obligatoria y NO está incluida: se cobra aparte a $550 + IVA por
 
 ### Casa Provitec — Provitec
 - Página: https://hostalia.com.mx/casas/provitec/
-- Capacidad: 12 personas · 4 recámaras · 7 camas
+- Capacidad: 12 personas · 5 recámaras · 7 camas
 - Entre semana: $1,560 + IVA directo
 - Fin de semana: $2,740 directo
 - Por mes: $40,000 sin servicios · $43,000 con servicios (agua, luz, gas e internet)
 - Destaca por: 12 personas, 7 camas, Recámara en planta baja, Cerca de Mieleras y Ferropuerto, Junto a Blvd. Revolución
-- Para cuadrillas y personal de planta: 12 personas en 4 recámaras con 7 camas, una de ellas en planta baja. En Provitec, junto al Blvd. Revolución, con salida directa a la carretera a Mieleras y cerca de la zona industrial de Montebello. Facturamos.
+- Para cuadrillas y personal de planta: 12 personas en 5 recámaras con 7 camas, una de ellas en planta baja. En Provitec, junto al Blvd. Revolución, con salida directa a la carretera a Mieleras y cerca de la zona industrial de Montebello. Facturamos.
 
 ### Casa Almendros — Almendros
 - Página: https://hostalia.com.mx/casas/almendros/
@@ -451,4 +451,4 @@ Para quien viaja a Torreón desde otra ciudad (por trabajo, obra, hospital o tor
 - Versión completa y citable de todo el sitio (casas, políticas, guías por zona y FAQ): https://hostalia.com.mx/llms-full.txt
 - Hub de guías por zona y ocasión: https://hostalia.com.mx/zonas/
 - Sitemap: https://hostalia.com.mx/sitemap.xml
-- Última actualización: 2026-12-13
+- Última actualización: 2026-12-14
