@@ -3563,7 +3563,18 @@ Hostalia (antes Home Express) renta 21 casas y departamentos propios en Torreón
 - P: ¿Facturan a una firma de fuera de Coahuila?
   R: Sí, CFDI a cualquier razón social de México.
 
-## Artículos del blog (51)
+## Artículos del blog (52)
+
+### Hospedaje rotativo en Torreón: casa fija o reservar cada semana
+- URL: https://hostalia.com.mx/blog/personal-que-rota-por-turnos-hospedaje-torreon/
+- Publicado: 2026-12-16
+- Resumen: Para personal que rota cada semana en Torreón, una casa fija por mes cuesta desde $35,000 + IVA sin servicios, con limpieza semanal de $550 + IVA y factura por periodo. Reservar semana a semana suele salir más caro y desordena la limpieza y la facturación.
+- P: ¿Cuánto cuesta una casa fija por mes para personal que rota en Torreón?
+  R: Depende del tamaño. Casa Cantera cuesta $35,000 + IVA al mes sin servicios y $38,000 + IVA con servicios. Casa Provitec, para 12 personas, va de $40,000 a $43,000 + IVA. Las demás se cotizan por WhatsApp según el periodo.
+- P: ¿La limpieza se cobra aparte?
+  R: Sí. La limpieza es obligatoria y cuesta $550 + IVA por servicio, una vez por semana. Se puede coordinar para que caiga el mismo día que entra el grupo nuevo.
+- P: ¿Puedo facturar el hospedaje por el periodo completo?
+  R: Sí. Facturamos CFDI por el periodo y el IVA se desglosa al facturar. Con una casa fija por mes sale un solo comprobante, más el de la limpieza si la incluyes.
 
 ### Hospedaje para técnicos de mantenimiento industrial en Torreón
 - URL: https://hostalia.com.mx/blog/hospedaje-tecnicos-mantenimiento-industrial-torreon/
